@@ -8,7 +8,7 @@ from typing import Optional
 from srl.spacemouse.spacemouse import SpaceMouse
 from srl.spacemouse.spacemousefilter import SpaceMouseFilter
 from srl.spacemouse.device import DEVICE_NAMES, DEVICE_SPECS
-from omni.isaac.ui.ui_utils import setup_ui_headers, get_style
+from isaacsim.gui.components.ui_utils import setup_ui_headers, get_style
 import numpy as np
 import carb
 
@@ -18,7 +18,6 @@ import weakref
 
 import omni.ext
 import asyncio
-from omni.isaac.core import World
 
 from functools import partial
 

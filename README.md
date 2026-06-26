@@ -5,14 +5,29 @@ This repository contains an Isaac Sim extension with:
 * UI for tuning sensitivity and plotting output signal
 * USD-based forwarder which will make device input available to other extensions via USD properties
 
-Tested with Isaac Sim 2022.2.1 and 2023.1.1.
+Tested with Isaac Sim `6.0.0`.
 
 This extension can be used standalone as a spacemouse driver on Isaac Sim for your own applications.
 See [Fast Explicit-Input Assistance for Teleoperation in Clutter](https://github.com/NVlabs/fast-explicit-teleop) for an example of using the spacemouse device for robot teleoperation.
 
 ## Installation
 
-Clone into `~/Documents/Kit/apps/Isaac-Sim/exts`, and rename the folder `srl.spacemouse`
+Breaking changes occured between Isaac Sim `5.1.0` and `6.0.0`.
+
+To clone version `2.x.x` of `srl.spacemouse` which is compatible with Isaac Sim `6.0.0` and later:
+
+    1. Clone into `~/Documents/Kit/apps/Isaac-Sim/exts`
+    1. Rename the folder `srl.spacemouse`
+
+To clone version `1.0.0` of `srl.spacemouse` which is compatible with Isaac Sim `5.1.0` and before:
+
+    1. Clone into `~/Documents/Kit/apps/Isaac-Sim/exts`
+    1. Rename the folder `srl.spacemouse`
+    1. In the `~/Documents/Kit/apps/Isaac-Sim/exts/srl.spacemouse` directory, switch to version `1.0.0` by running:
+
+    ```bash
+    git checkout 1ebfab2
+    ```
 
 The code depends on the `hid` Python module to read input from a SpaceMouse. To install it into the Isaac Sim Python environment, use the Python shim in the Isaac Sim installation folder:
 

@@ -5,8 +5,8 @@
 
 import omni.ui as ui
 from omni.kit.window.property.templates import LABEL_WIDTH, LABEL_HEIGHT
-from omni.isaac.ui.ui_utils import add_separator, add_line_rect_flourish
-from omni.isaac.ui.style import get_style, BUTTON_WIDTH, COLOR_X, COLOR_Y, COLOR_Z
+from isaacsim.gui.components.ui_utils import add_separator, add_line_rect_flourish
+from isaacsim.gui.components.style import get_style, BUTTON_WIDTH, COLOR_X, COLOR_Y, COLOR_Z
 from omni.kit.window.extensions import SimpleCheckBox
 import numpy as np
 

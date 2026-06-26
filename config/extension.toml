@@ -3,7 +3,7 @@ reloadable = true
 order = 0
 
 [package]
-version = "1.0.0"
+version = "2.0.0"
 category = "Simulation"
 title = "SRL SpaceMouse"
 description = "Extension providing SpaceMouse input"
@@ -16,7 +16,9 @@ writeTarget.kit = true
 
 [dependencies]
 "omni.kit.uiapp" = {}
-"omni.isaac.ui" = {}
+# "omni.isaac.ui" = {} # Renamed to isaacsim.gui.components in Isaac Sim 5.0+
+"isaacsim.gui.components" = {}
+# "isaacsim.core.api" = {} # Removed in Isaac Sim 6.0.0; World was unused here anyway
 
 [[python.module]]
 name = "srl.spacemouse"
