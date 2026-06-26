@@ -14,20 +14,26 @@ See [Fast Explicit-Input Assistance for Teleoperation in Clutter](https://github
 
 Breaking changes occured between Isaac Sim `5.1.0` and `6.0.0`.
 
+### Isaac Sim 6.0.0 and later
+
 To clone version `2.x.x` of `srl.spacemouse` which is compatible with Isaac Sim `6.0.0` and later:
 
-    1. Clone into `~/Documents/Kit/apps/Isaac-Sim/exts`
-    1. Rename the folder `srl.spacemouse`
+1. Clone into `~/Documents/Kit/apps/Isaac-Sim/exts`
+1. Rename the folder `srl.spacemouse`
+
+### Isaac Sim 5.1.0 and earlier
 
 To clone version `1.0.0` of `srl.spacemouse` which is compatible with Isaac Sim `5.1.0` and before:
 
-    1. Clone into `~/Documents/Kit/apps/Isaac-Sim/exts`
-    1. Rename the folder `srl.spacemouse`
-    1. In the `~/Documents/Kit/apps/Isaac-Sim/exts/srl.spacemouse` directory, switch to version `1.0.0` by running:
+1. Clone into `~/Documents/Kit/apps/Isaac-Sim/exts`
+1. Rename the folder `srl.spacemouse`
+1. In the `~/Documents/Kit/apps/Isaac-Sim/exts/srl.spacemouse` directory, switch to version `1.0.0` by running:
 
-    ```bash
-    git checkout 1ebfab2
-    ```
+```bash
+git checkout 1ebfab2
+```
+
+### Notes
 
 The code depends on the `hid` Python module to read input from a SpaceMouse. To install it into the Isaac Sim Python environment, use the Python shim in the Isaac Sim installation folder:
 
